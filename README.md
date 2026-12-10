@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/jake-ryan-template-for-freshers?ref=github)
 
-![Jake Ryan Template for Freshers template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22398-b96d-773b-93d0-28bae4e41e95/1796353271388.webp)
+![Jake Ryan Template for Freshers](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22398-b96d-773b-93d0-28bae4e41e95/1796353271388.webp)
 
 [Download the sample PDF](jake-ryan-template-for-freshers.pdf)
 
